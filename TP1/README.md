@@ -43,7 +43,7 @@ a base para o Deep Learning. Para isso, existem requisitos técnicos específico
 O seu notebook `.ipynb` deve ser auto-contido e bem organizado, funcionando como um relatório técnico
 do seu projeto. Ele deve conter as seguintes seções, com explicações claras para cada passo:
 
-1. **Identificação**: Nome completo do aluno e o resultado final da métrica principal (RMSE) no conjunto
+1. **Identificação**: Nome completo do aluno e o resultado final da métrica principal (RMSLE) no conjunto
    de teste.
 
 2. **Análise Exploratória e Pré-processamento**: Carregamento dos dados, visualizações, tratamento
@@ -60,12 +60,12 @@ do seu projeto. Ele deve conter as seguintes seções, com explicações claras 
    - Medição e comparação do tempo de treinamento em CPU vs. GPU.  
    - Gráfico da evolução da perda (loss) ao longo das épocas.  
    - Cálculo da métrica final no conjunto de teste.  
-     A métrica de avaliação principal será a **Raiz do Erro Quadrático Médio (Root Mean Squared Error - RMSE)**.
+     A métrica de avaliação principal será a **Raiz do Logaritmo do Erro Quadrático Médio (Root Mean Squared Logarithmic Error - RMSLE)**.
 
 6. **Conclusão**: Uma breve análise dos resultados, discutindo o desempenho do modelo, o impacto do
    feature engineering e a importância da aceleração por GPU.
 
-> O desempenho do seu modelo (RMSE) será um componente importante da nota.  
+> O desempenho do seu modelo (RMSLE) será um componente importante da nota.  
 > Alunos que demonstrarem um pré-processamento e feature engineering mais sofisticados, resultando
 > em um RMSE menor, serão valorizados.
 
@@ -78,6 +78,6 @@ Quando estiver pronto, entregue via [FORM](https://forms.gle/LdhELrn9iLuD4Dbr7),
 
 
 Esse arquivo deve conter:  
-(i) seu nome e o RMSE obtido no conjunto de teste,  
+(i) seu nome e o RMSLE obtido no conjunto de teste,  
 (ii) todo o código utilizado, com as saídas visíveis, e  
 (iii) o relatório integrado nas células de texto (Markdown), explicando a lógica por trás do seu código e das suas decisões.
