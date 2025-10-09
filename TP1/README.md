@@ -67,7 +67,7 @@ do seu projeto. Ele deve conter as seguintes seções, com explicações claras 
 
 > O desempenho do seu modelo (RMSLE) será um componente importante da nota.  
 > Alunos que demonstrarem um pré-processamento e feature engineering mais sofisticados, resultando
-> em um RMSE menor, serão valorizados.
+> em um RMSLE menor, serão valorizados.
 
 ---
 
